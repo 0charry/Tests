@@ -1,0 +1,75 @@
+body {
+    position: relative;
+    margin: 0;
+}
+
+ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    position: absolute;
+    filter: brightness(0.5);
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+img:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
+
+img:nth-of-type(1) {
+    height: 100vh;
+    top: 0vh;
+    left: 2vw;
+}
+
+img:nth-of-type(2) {
+    height: 100vh;
+    top: 50vh;
+    left: 6vw;
+}
+
+img:nth-of-type(3) {
+    height: 100vh;
+    top: 100vh;
+    left: 10vw;
+}
+
+img:nth-of-type(4) {
+    height: 100vh;
+    top: 0vh;
+    left: 40vw;
+}
+
+img:nth-of-type(5) {
+    height: 100vh;
+    top: 50vh;
+    left: 44vw;
+}
+
+img:nth-of-type(6) {
+    height: 100vh;
+    top: 100vh;
+    left: 48vw;
+}
+
+img:nth-of-type(7) {
+    height: 100vh;
+    top: 0vh;
+    left: 78vw;
+}
+
+img:nth-of-type(8) {
+    height: 100vh;
+    top: 50vh;
+    left: 82vw;
+}
+
+img:nth-of-type(9) {
+    height: 100vh;
+    top: 100vh;
+    left: 86vw;
+}

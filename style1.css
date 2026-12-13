@@ -1,0 +1,36 @@
+img {
+    width: 100vw;
+    height: 100vh;
+}
+body {
+    position: relative;
+    margin: 0;
+}
+ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+ol a img {
+    position: absolute;
+    width: 20vw;
+    height: 43vh;
+    top: 11vh;
+    left: 31.5vw;
+    transition: transform 0.3s ease;
+}
+ol li:nth-of-type(2) a img {
+    width: 48vw;
+    height: 8vh;
+    top: 75.3vh;
+    left: 4vw;
+}
+li:nth-of-type(3) a img {
+    width: 2vw;
+    height: auto;
+    top: 58vh;
+    left: 31.4vw;
+}
+ol a img:hover {
+    transform: scale(1.3);
+}
